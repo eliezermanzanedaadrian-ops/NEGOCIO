@@ -1,0 +1,27 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0b0f0d, #111);
+    color: white;
+  }
+  header {
+    background: url('https://media.giphy.com/media/l0HlQ7LRvNMIW3XlK/giphy.gif') center/cover;
+    padding: 60px 20px;
+    text-align: center;
+    color: #00ff99;
+    text-shadow: 2px 2px 8px black;
+  }
+  header h1 { margin: 0; font-size: 2.5em; }
+  nav { background-color: #111; padding: 15px; text-align: center; }
+  nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; padding: 8px 15px; border-radius: 5px; transition: 0.3s; }
+  nav a:hover { background-color: #00ff99; color: black; box-shadow: 0 0 15px #00ff99; }
+  section { padding: 50px; max-width: 1200px; margin: auto; display: flex; flex-wrap: wrap; gap: 30px; }
+  h2 { color: #00ff99; text-align: center; width: 100%; margin-bottom: 30px; }
+  .formulario { flex: 1 1 400px; background-color: #1a1a1a; padding: 20px; border-radius: 10px; }
+  .formulario label { display: block; margin-top: 15px; }
+  .formulario input, .formulario textarea { width: 100%; padding: 10px; margin-top: 5px; border-radius: 5px; border: none; }
+  .formulario button { margin-top: 20px; padding: 10px 20px; background-color: #00ff99; color: black; border: none; border-radius: 5px; cursor: pointer; transition: 0.3s; }
+  .formulario button:hover { background-color: #00ffaa; }
+  .mapa { flex: 1 1 500px; border-radius: 10px; overflow: hidden; }
+  footer { background-color: #0b0f0d; text-align: center; padding: 20px; margin-top: 40px; border-top: 2px solid #00ff99; }
+  .whatsapp { position: fixed; bottom: 20px; right: 20px; background: #25D366; color: white; font-size: 24px; padding: 15px; border-radius: 50%; text-decoration: none; box-shadow: 0 0 10px rgba(0,0,0,0.5); }

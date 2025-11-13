@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baruj Laptops - Catálogo</title>
+<link rel="stylesheet" href="castyle.css">
+<style>
+  
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Catálogo de Laptops</h1>
+  <p>Explora nuestras laptops por marcas y procesadores</p>
+</header>
+
+<nav>
+  <a href="index.html">Inicio</a>
+  <a href="catalogo.html">Catálogo</a>
+  <a href="accesorios.html">Accesorios</a>
+  <a href="nosotros.html">Nosotros</a>
+  <a href="citas.html">Citas & Ubicación</a>
+  <a href="contacto.html">Contacto</a>
+</nav>
+
+<!-- Submenú horizontal -->
+<div class="submenu-container" id="submenu">
+  <button onclick="showHP()">HP</button>
+  <button onclick="showRyzen()">Ryzen</button>
+</div>
+
+<section>
+  <div id="contenido">
+    <h2>Selecciona una opción para ver las laptops</h2>
+    <p style="text-align:center;">Haz clic en HP o Ryzen para ver los productos disponibles.</p>
+  </div>
+</section>
+
+<script>
+  const submenu = document.getElementById('submenu');
+  const contenido = document.getElementById('contenido');
+
+  function toggleSubmenu() {
+    submenu.style.display = submenu.style.display === 'flex' ? 'none' : 'flex';
+  }
+
+  function showHP() {
+    contenido.innerHTML = `
+      <h2>Laptops HP</h2>
+      <div class="catalogo">
+        <div class="producto">
+          <video autoplay loop muted>
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+          </video>
+          <h3>HP Pavilion</h3>
+          <p class="descripcion">Intel i5, 8GB RAM, 256GB SSD. Ideal para estudio y trabajo.</p>
+          <p><strong>$750</strong></p>
+        </div>
+        <div class="producto">
+          <img src="https://media.giphy.com/media/3o6Zt481isNVuQI1l6/giphy.gif" alt="HP Envy">
+          <h3>HP Envy</h3>
+          <p class="descripcion">Intel i7, 16GB RAM, 512GB SSD. Excelente para multitarea avanzada.</p>
+          <p><strong>$950</strong></p>
+        </div>
+      </div>`;
+  }
+
+  function showRyzen() {
+    contenido.innerHTML = `
+      <h2>Laptops con Procesador Ryzen</h2>
+      <div class="catalogo">
+        <div class="producto">
+          <img src="https://media.giphy.com/media/l0HlNQ03J5JxX6lva/giphy.gif" alt="Asus ZenBook">
+          <h3>Asus ZenBook Ryzen 7</h3>
+          <p class="descripcion">16GB RAM, 1TB SSD. Perfecta para gaming y productividad.</p>
+          <p><strong>$1150</strong></p>
+        </div>
+        <div class="producto">
+          <img src="https://media.giphy.com/media/xT9IgG50Fb7Mi0prBC/giphy.gif" alt="Lenovo Ryzen">
+          <h3>Lenovo Ryzen 5</h3>
+          <p class="descripcion">8GB RAM, 256GB SSD. Excelente opción para estudiantes y oficina.</p>
+          <p><strong>$700</strong></p>
+        </div>
+      </div>`;
+  }
+</script>
+
+<footer>
+  <p>&copy; 2025 Baruj Laptops - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
